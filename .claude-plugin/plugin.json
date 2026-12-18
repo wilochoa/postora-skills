@@ -1,0 +1,14 @@
+{
+  "name": "postora",
+  "displayName": "Postora",
+  "description": "Take a brand from zero to results on social with Postora: set up the brand kit, pick its themes and goals, plan and write posts, handle comments, review results and run experiments. Connects the Postora MCP server.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Postora"
+  },
+  "homepage": "https://postora.io",
+  "repository": "https://github.com/wilochoa/postora-skills",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://postora.io/privacy",
+  "keywords": ["social-media", "marketing", "content", "mcp"]
+}

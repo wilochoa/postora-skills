@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "postora": {
+      "type": "http",
+      "url": "https://postora.io/api/mcp"
+    }
+  }
+}
