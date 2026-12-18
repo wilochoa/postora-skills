@@ -2,7 +2,7 @@
   "name": "postora",
   "displayName": "Postora",
   "description": "Take a brand from zero to results on social with Postora: set up the brand kit, pick its themes and goals, plan and write posts, handle comments, review results and run experiments. Connects the Postora MCP server.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": {
     "name": "Postora"
   },

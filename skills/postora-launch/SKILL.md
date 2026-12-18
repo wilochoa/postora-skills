@@ -19,7 +19,7 @@ A launch is an arc over two to four weeks, not one announcement. What happens be
 4. **Create the campaign** with `create_campaign`: name, objective, key messages, dates, `art_direction`, a goal (`goal_metric` and `goal_target`) and its posts, each with one variant per connected network, its `pillar_id` and a suggested date. Link tracking is on by default, so web links are tagged and counted.
 5. **Images.** `render_design` for compositions of your own and `render_branded_image` for the templates, varying the layout. Then `get_campaign_images` to look at the set together and redo what repeats or clashes.
 6. **Links outside the posts.** `create_short_link` for the bio, the newsletter and communities, and tell the user where each one goes.
-7. **Email.** If the brand has subscribers (`list_emails`), `create_email_draft` for the day. You cannot send it; a person does.
+7. **Email.** If the brand has subscribers (`list_emails`), `create_email_draft` for the day. Leave it in review: a person sends it on the day, or you do with `send_email` on the day itself, only if `audience.agent_sending` is true and the user says yes to the final email and the number of recipients.
 8. **What is not a post** becomes a task with `create_tasks`: update the landing, install the tracking snippet if it is missing, prepare answers to questions, tell the people who could share it.
 9. **Close** with the campaign link, what a person must approve and schedule, and what you will check a week after with `get_campaign` and `get_analytics`.
 
