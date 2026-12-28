@@ -1,14 +1,14 @@
 {
-  "name": "postora",
-  "displayName": "Postora",
-  "description": "Take a brand from zero to results on social with Postora: set up the brand kit, pick its themes and goals, plan and write posts, handle comments, review results and run experiments. Connects the Postora MCP server.",
-  "version": "0.1.1",
+  "name": "posteneo",
+  "displayName": "Posteneo",
+  "description": "Take a brand from zero to results on social with Posteneo: set up the brand kit, pick its themes and goals, plan and write posts, handle comments, review results and run experiments. Connects the Posteneo MCP server.",
+  "version": "0.2.0",
   "author": {
-    "name": "Postora"
+    "name": "Posteneo"
   },
-  "homepage": "https://postora.io",
+  "homepage": "https://posteneo.com",
   "repository": "https://github.com/wilochoa/postora-skills",
   "license": "MIT",
-  "privacyPolicyUrl": "https://postora.io/privacy",
+  "privacyPolicyUrl": "https://posteneo.com/privacy",
   "keywords": ["social-media", "marketing", "content", "mcp"]
 }

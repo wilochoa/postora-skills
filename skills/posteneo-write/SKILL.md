@@ -1,7 +1,7 @@
 ---
-name: postora-write
+name: posteneo-write
 description: >-
-  Write a post for a brand in Postora: the hook, one version per connected network written for that network, hashtags, image, and a thread where the idea needs room. Use for any request to write, draft, rewrite or improve a social post, caption, tweet, thread or carousel for a brand in Postora: "write a post about X", "escribe un post", "draft a thread", "make this punchier", "adapt this for Instagram". Leaves drafts in review. Not for planning many posts (postora-plan) or a whole launch (postora-launch).
+  Write a post for a brand in Posteneo: the hook, one version per connected network written for that network, hashtags, image, and a thread where the idea needs room. Use for any request to write, draft, rewrite or improve a social post, caption, tweet, thread or carousel for a brand in Posteneo: "write a post about X", "escribe un post", "draft a thread", "make this punchier", "adapt this for Instagram". Leaves drafts in review. Not for planning many posts (posteneo-plan) or a whole launch (posteneo-launch).
 ---
 
 # Write a post
@@ -22,6 +22,7 @@ Write each one for its network. The same text pasted everywhere is flagged, and 
 - **Facebook:** links are clickable and get a preview. Short and plain.
 - **X:** 280 characters, links count as 23. When the idea needs room, use `thread_parts` (each within the limit) rather than squeezing. `first_comment` is published as the closing reply: put the link there when the first post reads better without it.
 - **Bluesky:** 300 characters with the link in full. Conversational. Threads and the closing reply work as on X.
+- **LinkedIn:** up to 3,000 characters, but only the first lines show before "see more": open with the point, then short paragraphs. No threads. A link in the text gets no preview card, so add an image or put the link in `first_comment`. Posteneo gets no views or reactions back from LinkedIn profiles: judge those posts by link clicks.
 
 `get_platform_guidelines` has the current limits. Check it instead of trusting your memory.
 

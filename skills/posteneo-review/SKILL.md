@@ -1,7 +1,7 @@
 ---
-name: postora-review
+name: posteneo-review
 description: >-
-  Review how a brand is doing in Postora and decide what changes: goals against their targets, what worked and what did not, the funnel, open tasks, experiments, and next week's plan. Also designs and reads A/B experiments. Use when the user asks "how are we doing", "weekly review", "revisión semanal", "what worked", "why did this post flop", "should we test X", "A/B test", "which hook works better", or at the end of a week or a campaign. Not for a site and SEO audit, which starts from get_audit_data.
+  Review how a brand is doing in Posteneo and decide what changes: goals against their targets, what worked and what did not, the funnel, open tasks, experiments, and next week's plan. Also designs and reads A/B experiments. Use when the user asks "how are we doing", "weekly review", "revisión semanal", "what worked", "why did this post flop", "should we test X", "A/B test", "which hook works better", or at the end of a week or a campaign. Not for a site and SEO audit, which starts from get_audit_data.
 ---
 
 # Review and experiments

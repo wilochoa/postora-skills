@@ -1,7 +1,7 @@
 ---
-name: postora-crisis
+name: posteneo-crisis
 description: >-
-  Stop and handle a problem with a brand's social presence in Postora: pause everything that is queued, review what is about to go out, and prepare a careful response. Use when the user says "stop everything", "pause the posts", "pausa todo", "we posted something wrong", "people are angry", "there's a crisis", when bad news makes the scheduled posts look tone-deaf, or when a mistake is found in queued content. Acts first (pause), then helps think.
+  Stop and handle a problem with a brand's social presence in Posteneo: pause everything that is queued, review what is about to go out, and prepare a careful response. Use when the user says "stop everything", "pause the posts", "pausa todo", "we posted something wrong", "people are angry", "there's a crisis", when bad news makes the scheduled posts look tone-deaf, or when a mistake is found in queued content. Acts first (pause), then helps think.
 ---
 
 # Crisis
@@ -11,7 +11,7 @@ When something goes wrong the first job is to stop making it worse. Scheduled po
 ## First: stop
 
 1. `list_brands` to find the brand, then `pause_publishing`. Nothing of that brand leaves the queue while it is paused, scheduled posts and retries included. It needs the admin role; if the tool says the user is not an admin, tell them who can do it and where.
-2. Tell the user it is paused and that **only an admin can resume it, in Postora** (brand settings). You cannot. When it resumes, posts whose time passed go back to approved to be given a new time.
+2. Tell the user it is paused and that **only an admin can resume it, in Posteneo** (brand settings). You cannot. When it resumes, posts whose time passed go back to approved to be given a new time.
 
 ## Then: see what is there
 
@@ -22,12 +22,12 @@ When something goes wrong the first job is to stop making it worse. Scheduled po
 
 5. Ask the user for the facts before writing a word: what happened, what is confirmed, what is being done, who decides. Do not fill gaps with assumptions.
 6. If a public response is right, draft one: what happened in plain words, what the brand is doing, when there will be more. No excuses, no blame, no promise the brand cannot keep, nothing the user has not confirmed. `create_post_drafts` leaves it in review; a person approves it.
-7. Replies to individual people follow the same line, short, and move to a private channel when personal details are involved (see `postora-engage`). Do not reply to everyone; do not argue.
+7. Replies to individual people follow the same line, short, and move to a private channel when personal details are involved (see `posteneo-engage`). Do not reply to everyone; do not argue.
 8. Leave what must be done outside social as tasks with `create_tasks` (fix the cause, update the site, tell the team).
 
 ## After
 
-9. When the user says it is over, remind them to resume publishing in Postora and to give new times to the posts that were held. Then a short note of what happened and what changes, so it is in the open next time.
+9. When the user says it is over, remind them to resume publishing in Posteneo and to give new times to the posts that were held. Then a short note of what happened and what changes, so it is in the open next time.
 
 ## What this skill does not do
 

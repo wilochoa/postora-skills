@@ -1,7 +1,7 @@
 ---
-name: postora-brand-setup
+name: posteneo-brand-setup
 description: >-
-  Set up a brand in Postora from the user's project: create it, fill its brand kit (voice, audience, positioning, proof, colors, fonts, logo) from what the repo and site actually say, and ask for what cannot be read. Use when the user says "set up my brand", "add this project to Postora", "configura mi marca", "create the brand kit", has just connected Postora, or get_brand_kit shows the journey at the foundation stage. Not for writing posts (postora-write) or choosing themes (postora-pillars).
+  Set up a brand in Posteneo from the user's project: create it, fill its brand kit (voice, audience, positioning, proof, colors, fonts, logo) from what the repo and site actually say, and ask for what cannot be read. Use when the user says "set up my brand", "add this project to Posteneo", "configura mi marca", "create the brand kit", has just connected Posteneo, or get_brand_kit shows the journey at the foundation stage. Not for writing posts (posteneo-write) or choosing themes (posteneo-pillars).
 ---
 
 # Set up a brand
@@ -30,7 +30,7 @@ The brand kit is what every other skill reads first. A thin kit produces generic
 
 ## Next
 
-Themes come next: `postora-pillars`. Then `postora-goals`.
+Themes come next: `posteneo-pillars`. Then `posteneo-goals`.
 
 ## House rules
 

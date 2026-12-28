@@ -1,8 +1,8 @@
 {
   "mcpServers": {
-    "postora": {
+    "posteneo": {
       "type": "http",
-      "url": "https://postora.io/api/mcp"
+      "url": "https://posteneo.com/api/mcp"
     }
   }
 }

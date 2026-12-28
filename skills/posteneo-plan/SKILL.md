@@ -1,7 +1,7 @@
 ---
-name: postora-plan
+name: posteneo-plan
 description: >-
-  Plan a brand's content calendar in Postora for the coming weeks or month: what goes out, on which network and day, spread across the content pillars, and leave the posts as drafts for review. Use when the user says "plan next month", "content calendar", "plan mensual", "what do we post this week", "fill the calendar", or the calendar has gaps. Needs pillars first (postora-pillars). Not for a single post (postora-write) or a launch (postora-launch).
+  Plan a brand's content calendar in Posteneo for the coming weeks or month: what goes out, on which network and day, spread across the content pillars, and leave the posts as drafts for review. Use when the user says "plan next month", "content calendar", "plan mensual", "what do we post this week", "fill the calendar", or the calendar has gaps. Needs pillars first (posteneo-pillars). Not for a single post (posteneo-write) or a launch (posteneo-launch).
 ---
 
 # Plan the calendar
@@ -11,11 +11,11 @@ A plan is a mix, not a list: the right themes in the right proportion, on days t
 ## Steps
 
 1. **Read.** `get_brand_kit` (voice, pillars with their planned shares, connected networks, journey), `get_analytics` (goals; which pillars, networks, weekdays and hours did best), `get_calendar` for the period (what is already there, `empty_days`, `pillar_mix`) and `list_campaigns` (do not collide with one).
-2. **No pillars?** Stop and define them with the user (`postora-pillars`). A month planned without themes is a month of one-offs.
+2. **No pillars?** Stop and define them with the user (`posteneo-pillars`). A month planned without themes is a month of one-offs.
 3. **Decide the volume** with the user: a cadence they can keep. A steady three a week beats a burst that stops.
 4. **Lay out the mix.** Give each pillar its share of the slots. Promotion stays in the minority. Check `get_recycle_candidates` for one or two old posts worth a new version.
 5. **Propose a table and wait for the user's yes:** date, network, pillar, the idea in a line, and the format. Put the strongest ideas on the weekdays and hours that worked best, if there is enough history to say so.
-6. **Write and create** with `create_post_drafts`, in batches if there are many: one variant per connected network, each written for that network (see `postora-write`), with `pillar_id`, `suggested_at` in the brand's time zone, and media where the network needs it (`list_media`, `render_design`, `render_branded_image`).
+6. **Write and create** with `create_post_drafts`, in batches if there are many: one variant per connected network, each written for that network (see `posteneo-write`), with `pillar_id`, `suggested_at` in the brand's time zone, and media where the network needs it (`list_media`, `render_design`, `render_branded_image`).
 7. **Check the result:** `get_calendar` again. The mix should be near the planned shares and no day should be crowded.
 8. **Close** with the review links and what a person still has to do (approve, schedule, add photos).
 

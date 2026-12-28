@@ -1,7 +1,7 @@
 ---
-name: postora-repurpose
+name: posteneo-repurpose
 description: >-
-  Get more out of what a brand already has in Postora: turn one idea, article or post into versions for several networks, and bring back old posts that did well as new versions. Use when the user says "repurpose this", "reutiliza esto", "turn this blog post into posts", "recycle our best posts", "what can we post again", or the calendar needs filling without new ideas. Not for writing from scratch (postora-write).
+  Get more out of what a brand already has in Posteneo: turn one idea, article or post into versions for several networks, and bring back old posts that did well as new versions. Use when the user says "repurpose this", "reutiliza esto", "turn this blog post into posts", "recycle our best posts", "what can we post again", or the calendar needs filling without new ideas. Not for writing from scratch (posteneo-write).
 ---
 
 # Repurpose and recycle
@@ -19,7 +19,7 @@ Two different jobs. Repurposing takes one idea across networks now. Recycling br
 
 ## Recycle what worked
 
-1. `get_recycle_candidates`: posts more than 60 days old that the team marked as evergreen or that are among the brand's best by engagement rate. If the list is empty, say what it takes: older posts with results, or posts marked evergreen in Postora.
+1. `get_recycle_candidates`: posts more than 60 days old that the team marked as evergreen or that are among the brand's best by engagement rate. If the list is empty, say what it takes: older posts with results, or posts marked evergreen in Posteneo.
 2. For each candidate worth it, read the original with `get_post` and say in one line why you think it worked (the hook, the theme, the format). Drop what has expired: promotions, dates, old numbers.
 3. Propose a new version of each: another hook, the fact updated, another format (a text post as a carousel or a thread) or another network. Wait for the user's yes.
 4. `create_post_drafts` with `recycled_from` set to the original's `post_id`, its `pillar_id`, and a suggested date. Do not stack two recycled posts in the same week.

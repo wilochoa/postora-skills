@@ -1,12 +1,12 @@
 {
-  "name": "postora",
-  "description": "Postora's plugin for Claude Code: skills and the MCP server to run a brand's social media.",
-  "owner": { "name": "Postora" },
+  "name": "posteneo",
+  "description": "Posteneo's plugin for Claude Code: skills and the MCP server to run a brand's social media.",
+  "owner": { "name": "Posteneo" },
   "plugins": [
     {
-      "name": "postora",
+      "name": "posteneo",
       "source": "./",
-      "description": "Skills that take a brand from zero to results on social, on top of the Postora MCP server."
+      "description": "Skills that take a brand from zero to results on social, on top of the Posteneo MCP server."
     }
   ]
 }

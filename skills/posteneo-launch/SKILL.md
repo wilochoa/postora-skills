@@ -1,7 +1,7 @@
 ---
-name: postora-launch
+name: posteneo-launch
 description: >-
-  Plan and prepare the launch of a product, feature or offer for a brand in Postora: a campaign in three stretches (before, the day, after) with its posts, images, tracked links, an email and the tasks that are not posts. Use when the user says "I'm launching X", "launch plan", "plan de lanzamiento", "announce the new version", "turn this changelog into posts", or gives a launch date. Not for the regular calendar (postora-plan).
+  Plan and prepare the launch of a product, feature or offer for a brand in Posteneo: a campaign in three stretches (before, the day, after) with its posts, images, tracked links, an email and the tasks that are not posts. Use when the user says "I'm launching X", "launch plan", "plan de lanzamiento", "announce the new version", "turn this changelog into posts", or gives a launch date. Not for the regular calendar (posteneo-plan).
 ---
 
 # Launch

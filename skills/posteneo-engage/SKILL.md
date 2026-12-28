@@ -1,7 +1,7 @@
 ---
-name: postora-engage
+name: posteneo-engage
 description: >-
-  Handle the comments on a brand's published posts in Postora: read what people said, sort what needs an answer, draft replies in the brand's voice, and post them when the workspace allows it. Use when the user says "check the comments", "reply to comments", "responde los comentarios", "what are people saying", "help me keep up with replies", after a post goes out, or when get_brand_kit shows the journey at the engage stage. Not for a crisis (postora-crisis).
+  Handle the comments on a brand's published posts in Posteneo: read what people said, sort what needs an answer, draft replies in the brand's voice, and post them when the workspace allows it. Use when the user says "check the comments", "reply to comments", "responde los comentarios", "what are people saying", "help me keep up with replies", after a post goes out, or when get_brand_kit shows the journey at the engage stage. Not for a crisis (posteneo-crisis).
 ---
 
 # Comments
@@ -24,7 +24,7 @@ Replying is the part of social that builds a relationship, and it is the part th
 
 ## Take it out of the comments
 
-A complaint with personal details, an angry thread, anything legal: one short public reply that says the brand is on it and where to continue (the brand's support address or direct messages), then stop replying in public. If it is spreading, that is `postora-crisis`.
+A complaint with personal details, an angry thread, anything legal: one short public reply that says the brand is on it and where to continue (the brand's support address or direct messages), then stop replying in public. If it is spreading, that is `posteneo-crisis`.
 
 ## House rules
 

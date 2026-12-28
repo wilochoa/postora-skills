@@ -1,7 +1,7 @@
 ---
-name: postora-pillars
+name: posteneo-pillars
 description: >-
-  Define a brand's content pillars in Postora: the 3 to 5 themes it keeps posting about, saved as data so every post is filed under one and results can be compared by theme. Use when the user asks "what should I post about", "content pillars", "pilares de contenido", "content themes", when their feed feels random, before planning a month, or when get_brand_kit says the brand has no pillars. Also files existing posts under pillars. Not for writing the posts (postora-write) or planning dates (postora-plan).
+  Define a brand's content pillars in Posteneo: the 3 to 5 themes it keeps posting about, saved as data so every post is filed under one and results can be compared by theme. Use when the user asks "what should I post about", "content pillars", "pilares de contenido", "content themes", when their feed feels random, before planning a month, or when get_brand_kit says the brand has no pillars. Also files existing posts under pillars. Not for writing the posts (posteneo-write) or planning dates (posteneo-plan).
 ---
 
 # Content pillars
@@ -32,7 +32,7 @@ A pillar is a subject the brand owns: "payroll without a specialist", "the craft
 
 ## Next
 
-`postora-goals` if the brand has none, then `postora-plan`.
+`posteneo-goals` if the brand has none, then `posteneo-plan`.
 
 ## House rules
 
